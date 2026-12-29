@@ -1,0 +1,7 @@
+*.jl.*.cov
+*.jl.cov
+*.jl.mem
+/docs/Manifest*.toml
+/docs/build/
+.vscode"Manifest.toml" 
+Manifest.toml
